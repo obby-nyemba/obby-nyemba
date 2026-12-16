@@ -14,7 +14,7 @@ I'm a computer science student who loves Linux, Bash, Python and C++, with a gro
 
 🔭 &nbsp;I'm currently working on **Linux commands menu**  
 🌱 &nbsp;I'm currently learning **c++**  
-🤔 &nbsp;I'm looking for help with **openCV**  
+🤔 &nbsp;I'm looking for help with **devOps**  
 💬 &nbsp;Ask me about **linux**  
 😄 &nbsp;Pronouns: **he/him**  
 ⚡ &nbsp;Fun fact: **don't touch if it works**
